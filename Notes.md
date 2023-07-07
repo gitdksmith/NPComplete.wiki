@@ -1,0 +1,4 @@
+- [ ] Mapping of state codes to full names
+- [ ] Ability to scroll through images
+- [ ] Sort by state selector
+- [ ] Background image for explore page, give list elements semi transparent background with clear separation
